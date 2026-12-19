@@ -1,0 +1,16 @@
+# secrets and personal config - never commit these
+secret.json
+tg.json
+settings.json
+
+# runtime state
+live_state.json
+live_trades.csv
+HALT
+*.tmp
+*.log
+
+# python
+venv/
+__pycache__/
+*.pyc

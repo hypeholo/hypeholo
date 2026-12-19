@@ -1,0 +1,14 @@
+[Unit]
+Description=hypeholo - Hyperliquid copy-trading bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/hypeholo
+ExecStart=/home/ubuntu/hypeholo/venv/bin/python -u livecopy.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
